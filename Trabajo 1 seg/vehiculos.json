@@ -1,0 +1,18 @@
+{
+  "ACV123": {
+    "placa": "ACV123",
+    "marca": "HFHF",
+    "modelo": "FGHFGH",
+    "tipo": "Sedán",
+    "color": "GGTDGD",
+    "estado": "Inactivo"
+  },
+  "ACD124": {
+    "placa": "ACD124",
+    "marca": "MCLAREN",
+    "modelo": "1234",
+    "tipo": "Deportivo",
+    "color": "NARANJA",
+    "estado": "Activo"
+  }
+}
